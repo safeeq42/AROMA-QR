@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AROMA KIDS WEAR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="logo-title">
+    <img src="/mnt/data/A_digital_vector_logo_features_a_black_square_back.png" alt="Aroma Kids Wear Logo" class="logo" />
+    <h1>AROMA KIDS WEAR</h1>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#collections">Collections</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="qr-header" id="qrcode"></div>
+</header>
+
+<section id="home" class="hero">
+  <h2>Where Comfort Meets Style for Little Ones</h2>
+  <p>Premium kids wear crafted with love, softness, and care.</p>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    AROMA KIDS WEAR is a kids clothing brand based in Tiruppur, Tamil Nadu,
+    delivering comfortable and stylish kids wear parents trust.
+  </p>
+</section>
+
+<section id="collections">
+  <h2>Our Collections</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://u-mercari-images.mercdn.net/photos/m72006055647_7.jpg" alt="Boys T-Shirt" />
+      <h3>Boys Wear</h3>
+    </div>
+    <div class="card">
+      <img src="https://media.maxfashion.com/i/max/B23KBYFSMRDTR315YELLOWLIGHT-B23KBYFSMRDTR315-MXSPR23290123_01-2100.jpg" alt="Girls T-Shirt" />
+      <h3>Girls Wear</h3>
+    </div>
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/b7/c8/2f/b7c82f677f39535fa9fcdc9caa8813e9.jpg" alt="Seasonal T-Shirt" />
+      <h3>Seasonal Wear</h3>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Owner:</strong> Abdul Salam – 9994056722</p>
+  <p><strong>Manager:</strong> Abdul Basith – 8870318686</p>
+  <p>
+    43, North Face Of Door, Sorapuri Layout, 1st Street,<br />
+    Kangayam Road, Tiruppur – 641604,<br />
+    Tamil Nadu, India
+  </p>
+</section>
+
+<a href="https://wa.me/919994056722" class="whatsapp" target="_blank">WhatsApp</a>
+
+<footer>
+  <p>© 2026 AROMA KIDS WEAR. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+<script>
+  new QRCode(document.getElementById("qrcode"), {
+    text: "https://aromakidswear.example.com", // Change this URL to your real site
+    width: 100,
+    height: 100,
+    colorDark: "#000000",
+    colorLight: "#ffffff",
+    correctLevel: QRCode.CorrectLevel.H
+  });
+</script>
+
+</body>
+</html>
